@@ -4,11 +4,11 @@
 
 - 3 large eggs
 - 1 tablespoon butter
+- 1/4 cup shredded cheese (cheddar, gruyere, or your preference)
 - Salt and pepper to taste
 
 ### Optional Fillings
 
-- Shredded cheese
 - Diced ham
 - Chopped mushrooms
 - Diced bell peppers
